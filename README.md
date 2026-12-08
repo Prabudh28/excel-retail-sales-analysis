@@ -22,7 +22,7 @@ Which products and markets actually drive revenue, and which stock is tying up i
 
 - **Revenue is concentrated:** about 20% of products generate about 80% of revenue, so procurement, marketing and stock-holding should focus on that core range.
 - **Slow-moving stock:** a clear list of the lowest-selling products, as candidates for promotion, bundling or discontinuation.
-- **Markets:** the country slicer shows the UK dominates, with a long tail of export markets worth testing for growth.
+- **Markets:** the country slicer breaks sales down by market, showing the key markets and where there is room to grow.
 
 | Pareto analysis | Quarterly sales |
 |---|---|
