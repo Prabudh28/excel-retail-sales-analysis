@@ -1,29 +1,47 @@
-# Excel-Retail-Sales-Analysis
-An end-to-end analysis of a UK online retailer's sales data, using Power Query, Pivot Tables, and interactive dashboards to derive business insights.
+# Excel Retail Sales Analysis
 
+End-to-end analysis of 540,000+ transactions from a UK online retailer, built entirely in Microsoft Excel: Power Query for cleaning, PivotTables for analysis and an interactive dashboard with slicers.
 
-# Online Retail Transaction Analysis
-Tool: Microsoft Excel
-Project Overview
-This project presents an in-depth audit and analysis of over 540,000 sales transactions from a real UK-based online retailer. The goal was to leverage advanced Excel functionalities to clean, process, and analyse the dataset to uncover actionable business insights, focusing on revenue concentration and inventory management.
+![Interactive Excel dashboard](images/dashboard.png)
 
-Tools & Techniques Used
-Data Cleaning & ETL: Power Query was used to import the raw CSV data, handle missing values, filter out cancelled transactions and duplicates, and transform the data into a clean, analysis-ready format.
+## Problem
 
-Data Analysis: Pivot Tables were used to aggregate and segment the data, allowing for a deep dive into product performance and revenue metrics.
+Which products and markets actually drive revenue, and which stock is tying up inventory?
 
-Key Metrics Calculated: A Pareto Analysis (80/20 Rule) was conducted to identify the top products contributing to the majority of the revenue.
+## Approach
 
-Reporting & Visualization: An Interactive Dashboard was built, featuring Pivot Charts and Slicers to provide a dynamic and user-friendly view of the key findings.
+1. **Clean (Power Query):** imported the raw data, removed missing customer IDs, cancelled invoices and duplicates, and typed the columns into an analysis-ready table.
+2. **Analyse (PivotTables):** revenue by product, country and period.
+3. **Pareto (80/20) analysis:** ranked products by cumulative share of revenue.
+4. **Slow-movers report:** listed the products with the lowest quantities sold.
+5. **Dashboard:** Pivot Charts with slicers for country and time.
 
-Key Findings & Insights
-Revenue Concentration (Pareto Principle): The analysis confirmed that a small subset of products drives the majority of income. Specifically, the top 20% of products were found to contribute to approximately 80% of the total revenue. This insight is critical for strategic procurement, marketing focus, and stock prioritisation.
+![Cleaned data in Power Query](images/power-query-cleaned-data.png)
 
-Slow-Moving Inventory Identified: A report was generated to highlight the slowest-moving goods (products with the lowest sales quantity). This automated report provides the business with a clear list of products that may require marketing promotions, bundling, or potential discontinuation to optimize inventory turnover.
+## Findings
 
-Geographic Sales Insights: Using interactive slicers, the dashboard allows for a quick breakdown of sales performance by country, revealing key markets and potential areas for business growth.
+- **Revenue is concentrated:** about 20% of products generate about 80% of revenue, so procurement, marketing and stock-holding should focus on that core range.
+- **Slow-moving stock:** a clear list of the lowest-selling products, as candidates for promotion, bundling or discontinuation.
+- **Markets:** the country slicer shows the UK dominates, with a long tail of export markets worth testing for growth.
 
-Project Files
-Online Retail.xlsx: The final Excel workbook containing the raw data, the cleaned data table, the Power Query connection, the PivotTable analyses, and the interactive dashboard.
+| Pareto analysis | Quarterly sales |
+|---|---|
+| ![Pareto analysis](images/pareto-analysis.png) | ![Quarterly sales](images/sales-quarterly.png) |
 
-README.md: This summary file.
+| Monthly sales | Slow-moving products |
+|---|---|
+| ![Sales over time](images/sales-over-time.png) | ![Slow-moving products](images/slow-moving-products.png) |
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `online-retail-analysis-workbook.zip` | The Excel workbook: raw data, Power Query steps, PivotTables and dashboard (unzip to open) |
+| `project-report.pdf` | Written report |
+| `images/` | Dashboard and analysis screenshots |
+
+**Data:** [Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail), UCI Machine Learning Repository (Dec 2010 – Dec 2011).
+
+## Skills
+
+Excel · Power Query (ETL) · PivotTables and Pivot Charts · slicers and dashboard design · Pareto analysis · inventory analysis
